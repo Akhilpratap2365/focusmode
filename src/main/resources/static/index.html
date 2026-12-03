@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusMode Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h2>FocusMode</h2>
+  <span>Stay focused. Stay productive.</span>
+</header>
+
+<main>
+  <h1>Take control of your focus.</h1>
+  <p>Disconnect from distractions and focus on what matters.</p>
+
+  <section class="timer">
+    <h2 id="timer">25:00</h2>
+    <p id="status">Ready to focus?</p>
+
+    <label for="duration">Session duration</label>
+    <select id="duration">
+      <option value="15">15 minutes</option>
+      <option value="25" selected>25 minutes</option>
+      <option value="45">45 minutes</option>
+      <option value="60">60 minutes</option>
+    </select>
+
+    <div class="actions">
+      <button id="startBtn">Start Focus</button>
+      <button id="stopBtn">Stop Session</button>
+    </div>
+  </section>
+
+  <section class="device">
+    <h3>Desktop Companion</h3>
+    <p id="deviceStatus">Not connected</p>
+    <button id="pairBtn">Pair Device</button>
+  </section>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
