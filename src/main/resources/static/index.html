@@ -4,44 +4,118 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FocusMode Dashboard</title>
+  <title>Focus Mode Dashboard</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<header>
-  <h2>FocusMode</h2>
-  <span>Stay focused. Stay productive.</span>
-</header>
-
-<main>
-  <h1>Take control of your focus.</h1>
-  <p>Disconnect from distractions and focus on what matters.</p>
-
-  <section class="timer">
-    <h2 id="timer">25:00</h2>
-    <p id="status">Ready to focus?</p>
-
-    <label for="duration">Session duration</label>
-    <select id="duration">
-      <option value="15">15 minutes</option>
-      <option value="25" selected>25 minutes</option>
-      <option value="45">45 minutes</option>
-      <option value="60">60 minutes</option>
-    </select>
-
-    <div class="actions">
-      <button id="startBtn">Start Focus</button>
-      <button id="stopBtn">Stop Session</button>
+<div class="app-container">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">F</div>
+      <h2>FocusMode</h2>
     </div>
-  </section>
 
-  <section class="device">
-    <h3>Desktop Companion</h3>
-    <p id="deviceStatus">Not connected</p>
-    <button id="pairBtn">Pair Device</button>
-  </section>
-</main>
+    <nav>
+      <a href="#" class="nav-link active">Dashboard</a>
+      <a href="#sessions" class="nav-link">Session History</a>
+      <a href="#device" class="nav-link">My Device</a>
+      <a href="#policies" class="nav-link">Focus Policies</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <span class="status-dot"></span>
+      <span>Dashboard Active</span>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PERSONAL PRODUCTIVITY</p>
+        <h1>Focus Dashboard</h1>
+      </div>
+      <div class="profile">
+        <div class="avatar">D</div>
+        <div>
+          <strong>My Account</strong>
+          <p>Focus User</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR PRODUCTIVITY SPACE</p>
+        <h2>Stay focused. Get things done.</h2>
+        <p>Take control of your time and build better habits.</p>
+      </div>
+      <div class="welcome-icon">✦</div>
+    </section>
+
+    <section class="dashboard-grid">
+      <div class="card timer-card">
+        <p class="card-label">FOCUS TIMER</p>
+        <div class="timer" id="timer">25:00</div>
+        <p class="muted" id="timer-status">Ready for your next session</p>
+
+        <div class="timer-actions">
+          <button id="start-btn" class="primary-btn">Start Focus</button>
+          <button id="stop-btn" class="secondary-btn">Stop</button>
+        </div>
+      </div>
+
+      <div class="card device-card" id="device">
+        <p class="card-label">DESKTOP COMPANION</p>
+        <div class="device-icon">⌘</div>
+        <h3 id="device-status">Not Connected</h3>
+        <p class="muted">Pair your desktop companion to manage supported distractions.</p>
+        <button class="secondary-btn" id="pair-btn">Pair Device</button>
+      </div>
+    </section>
+
+    <section class="card" id="policies">
+      <div class="section-heading">
+        <div>
+          <p class="card-label">YOUR SETTINGS</p>
+          <h2>Focus Policies</h2>
+        </div>
+        <span class="tag">Preview</span>
+      </div>
+
+      <div class="policy-row">
+        <div>
+          <strong>Block distracting websites</strong>
+          <p class="muted">Only supported websites configured by your policy</p>
+        </div>
+        <span class="policy-status">Not configured</span>
+      </div>
+
+      <div class="policy-row">
+        <div>
+          <strong>Desktop reminders</strong>
+          <p class="muted">Receive reminders during your focus session</p>
+        </div>
+        <span class="policy-status">Not configured</span>
+      </div>
+    </section>
+
+    <section class="card history-card" id="sessions">
+      <div class="section-heading">
+        <div>
+          <p class="card-label">YOUR ACTIVITY</p>
+          <h2>Recent Sessions</h2>
+        </div>
+      </div>
+      <div id="session-list" class="empty-state">
+        No focus sessions yet. Start your first session!
+      </div>
+    </section>
+
+    <footer>
+      FocusMode Dashboard · Stay productive, stay in control.
+    </footer>
+  </main>
+</div>
 
 <script src="js/app.js"></script>
 </body>
